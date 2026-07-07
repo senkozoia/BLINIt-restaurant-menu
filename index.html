@@ -3,73 +3,157 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>BLINIT Menu</title>
 
 <style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
 body{
-    margin:0;
-    font-family:Arial, Helvetica, sans-serif;
-    background:#f7f7f7;
-    display:flex;
-    justify-content:center;
-    align-items:center;
+
+    font-family: "Helvetica Neue", Arial, sans-serif;
+
+    background:linear-gradient(135deg,#d8d8d8,#bfbfbf,#d9d9d9);
+
     height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
 }
 
-.box{
-    background:white;
-    padding:40px;
-    border-radius:20px;
-    box-shadow:0 10px 30px rgba(0,0,0,.15);
+.card{
+
+    width:360px;
+
+    background:rgba(255,255,255,.96);
+
+    border-radius:22px;
+
+    padding:45px;
+
     text-align:center;
-    width:320px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.18);
+
 }
 
-h1{
-    margin:0;
-    font-size:42px;
+.logo{
+
+    font-size:44px;
+
+    font-weight:700;
+
+    letter-spacing:8px;
+
     color:#222;
+
+    margin-bottom:12px;
+
 }
 
-p{
-    color:#666;
-    margin-bottom:30px;
+.subtitle{
+
+    font-size:16px;
+
+    color:#777;
+
+    margin-bottom:35px;
+
+    letter-spacing:1px;
+
 }
 
-a{
+.button{
+
     display:block;
+
     text-decoration:none;
-    background:#222;
-    color:white;
-    padding:16px;
+
+    color:#222;
+
+    background:white;
+
+    border:2px solid #d4d4d4;
+
+    padding:18px;
+
     margin:15px 0;
-    border-radius:12px;
-    font-size:22px;
-    transition:.2s;
+
+    border-radius:14px;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    transition:.25s;
+
 }
 
-a:hover{
-    background:#444;
+.button:hover{
+
+    background:#222;
+
+    color:white;
+
+    border-color:#222;
+
+    transform:translateY(-2px);
+
 }
+
+.footer{
+
+    margin-top:30px;
+
+    color:#999;
+
+    font-size:12px;
+
+    letter-spacing:2px;
+
+}
+
 </style>
 
 </head>
 
 <body>
 
-<div class="box">
+<div class="card">
 
-<h1>BLINIT</h1>
+<div class="logo">BLINIT</div>
 
-<p>Please choose your language</p>
+<div class="subtitle">
+Please choose your language
+</div>
 
-<a href="menu-ru.pdf">🇷🇺 Русский</a>
+<a class="button" href="menu-en.pdf">
+English
+</a>
 
-<a href="menu-en.pdf">🇬🇧 English</a>
+<a class="button" href="menu-fi.pdf">
+Suomi
+</a>
 
-<a href="menu-fi.pdf">🇫🇮 Suomi</a>
+<a class="button" href="menu-ru.pdf">
+Русский
+</a>
+
+<div class="footer">
+EST. HELSINKI
+</div>
 
 </div>
 
 </body>
+
 </html>
